@@ -8,31 +8,35 @@ Software engineer focused on building reliable backend services, relational data
 
 ---
 
-## Selected Engineering Work
+## Tech Stack
 
-### [DataSleuth AI](https://github.com/aymenALa/datasleuth-ai)
-Autonomous CSV data quality investigation platform that separates LLM investigation planning from deterministic Python computation, verifying numerical claims against executed tool outputs without mutating source datasets.
-- **Stack:** Python, Streamlit, Pandas, Plotly, Groq SDK, Pytest
-- **Links:** [Repository](https://github.com/aymenALa/datasleuth-ai) · [Case Study](https://aymen-alioua.vercel.app/projects/datasleuth)
+### Backend & APIs
+![Java](https://img.shields.io/badge/Java-1F2937?style=flat-square&logo=openjdk&logoColor=F89820)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-1F2937?style=flat-square&logo=springboot&logoColor=6DB33F)
+![Python](https://img.shields.io/badge/Python-1F2937?style=flat-square&logo=python&logoColor=3776AB)
+![FastAPI](https://img.shields.io/badge/FastAPI-1F2937?style=flat-square&logo=fastapi&logoColor=009688)
+![Node.js](https://img.shields.io/badge/Node.js-1F2937?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
 
-### [Invoice Management System](https://github.com/aymenALa/Invoice-Management-System)
-Full-stack financial operations platform and client self-service portal featuring JWT authentication, role-based access control (RBAC), invoice lifecycle tracking, email notifications, and PDF invoice generation.
-- **Stack:** Java 21, Spring Boot, Spring Security, PostgreSQL, Angular, TypeScript, Tailwind CSS
-- **Links:** [Repository](https://github.com/aymenALa/Invoice-Management-System) · [Case Study](https://aymen-alioua.vercel.app/projects/invoice-management) · [Live Demo](https://invoice-management-system-ten-sandy.vercel.app/)
+### AI & Data
+![Pandas](https://img.shields.io/badge/Pandas-1F2937?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-1F2937?style=flat-square&logo=numpy&logoColor=4DABCF)
+![Streamlit](https://img.shields.io/badge/Streamlit-1F2937?style=flat-square&logo=streamlit&logoColor=FF4B4B)
+![Plotly](https://img.shields.io/badge/Plotly-1F2937?style=flat-square&logo=plotly&logoColor=7B83EB)
+`LLM Tool Calling` · `AI Agents`
 
-### [eDent](https://github.com/aymenALa/eDent)
-Full-stack academic dental education platform with Spring Boot REST APIs, coordinate-based tooth-landmark geometric scoring, time-sensitive SMTP OTP validation, RBAC dashboards, and PDF reporting.
-- **Stack:** Java 17, Spring Boot, MySQL, Hibernate, React, Vite, Tailwind CSS
-- **Links:** [Repository](https://github.com/aymenALa/eDent) · [Case Study](https://aymen-alioua.vercel.app/projects/edent) · [Live Demo](https://e-dent.vercel.app/)
+### Frontend & Databases
+![TypeScript](https://img.shields.io/badge/TypeScript-1F2937?style=flat-square&logo=typescript&logoColor=3178C6)
+![JavaScript](https://img.shields.io/badge/JavaScript-1F2937?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![React](https://img.shields.io/badge/React-1F2937?style=flat-square&logo=react&logoColor=61DAFB)
+![Angular](https://img.shields.io/badge/Angular-1F2937?style=flat-square&logo=angular&logoColor=DD0031)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1F2937?style=flat-square&logo=postgresql&logoColor=4169E1)
+![MySQL](https://img.shields.io/badge/MySQL-1F2937?style=flat-square&logo=mysql&logoColor=4479A1)
 
----
-
-## Core Technical Areas
-
-- **Backend Engineering:** Java, Spring Boot, Spring Security (JWT, RBAC), RESTful APIs, Python
-- **AI & Data Engineering:** Python, Pandas, Plotly, Streamlit, LLM Tool-Calling Pipelines, Deterministic Verification
-- **Full-Stack Development:** TypeScript, Angular, React, Next.js, Tailwind CSS
-- **Databases, Testing & Tools:** PostgreSQL, MySQL, Hibernate / JPA, Pytest, Docker, Git
+### Tools & Practices
+![Docker](https://img.shields.io/badge/Docker-1F2937?style=flat-square&logo=docker&logoColor=2496ED)
+![Git](https://img.shields.io/badge/Git-1F2937?style=flat-square&logo=git&logoColor=F05032)
+![Pytest](https://img.shields.io/badge/Pytest-1F2937?style=flat-square&logo=pytest&logoColor=0A9EDC)
+![Postman](https://img.shields.io/badge/Postman-1F2937?style=flat-square&logo=postman&logoColor=FF6C37)
 
 ---
 
